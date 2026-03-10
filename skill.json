@@ -1,0 +1,42 @@
+{
+  "name": "openclaw-clean",
+  "version": "1.0.0",
+  "description": "彻底清理 OpenClaw 遗留的每一个字节，支持 dry-run 预览模式",
+  "license": "MIT",
+  "keywords": [
+    "openclaw",
+    "uninstall",
+    "cleanup",
+    "dry-run",
+    "卸载"
+  ],
+  "triggers": [
+    "清理 OpenClaw",
+    "卸载 OpenClaw",
+    "删除 OpenClaw",
+    "clean openclaw",
+    "uninstall OpenClaw",
+    "remove OpenClaw"
+  ],
+  "platforms": [
+    "macOS",
+    "Linux",
+    "Windows"
+  ],
+  "features": [
+    "dry-run 预览模式：扫描列出待清理项，不执行删除",
+    "-y 跳过确认，适合脚本集成",
+    "删除前显示每项大小，末尾汇总释放空间",
+    "带时间戳的结构化日志输出",
+    "自动发现 Windows 计划任务",
+    "支持多 profile 残留清理",
+    "脚本执行后自动删除自身"
+  ],
+  "files": [
+    "openclaw-killer.sh",
+    "openclaw-killer.ps1",
+    "openclaw-killer.skill.md",
+    "README.md",
+    "LICENSE"
+  ]
+}
